@@ -10,7 +10,7 @@ encrypt them with an active GPG key. It's well described
 although in [here](https://gist.github.com/bnagy/8914f712f689cc01c267) some
 minor objections about this method are made. Both are worth a read.
 
-If `<enter-command>` is enabled in neomutt, a wily intruder to your neomutt
+If `<enter-command>` is enabled in neomutt, a wily intruder to your neomutt session
 could see the passwords by just typing `:$<variable>`. So it might be a good
 idea to disable `<enter-command>`. In this case all the rest of commands should
 be bound to some key in order to be executed: 
